@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+.topnav {
+        overflow: hidden;
+            background-color:white;
+            display: flex;
+            align-items: center;
+            justify-content:space-evenly;
+            height: 100px;
+          }
+          
+          .topnav a {
+            float: left;
+            color: black;
+            text-align:end;
+            
+            text-decoration: none;
+            font-size: 25px;
+            padding-right: 50px;
+          }
+          
+          
+    .topnav a:hover {
+          background-color: white;
+            color: black;
+          }
+          
+    .topnav d.active {
+            background-color: white;
+            color: black;
+          }
+
+
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  vertical-align: middle;
+}
+
+/* Position the image container (needed to position the left and right arrows) */
+.container {
+  position: relative;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Container for image text */
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Six columns side by side */
+.column {
+  float: left;
+  width: 16.66%;
+}
+
+/* Add a transparency effect for thumnbail images */
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+
+footer{
+    margin-top:15px;
+   
+}
+
+.foot-panal2{
+  padding-top: 50px;
+    background-color: #d9d4d4;
+    color:white;
+    height:400px;
+    display:flex;
+    justify-content: space-evenly;
+}
+ul a{
+    display:block;
+    font-size:0.85rem;
+    margin-top:20px;
+    color:white;
+}
+/* panal3 */
+.foot-panal3{
+    background-color:#d9d4d4 ;
+    color:white;
+    border:0.5px solid white;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.logo{
+    background-image: url('icon3.avif');
+    background-size: cover;
+    height:50px;
+    width:250px;
+}
+/* panal 4 */
+
+
+.pages{
+    padding-top:25px ;
+
+}
+.copyright{
+  display:flex;
+    justify-content:center;
+    align-items: center;
+    color: gray;
+    padding-top:5px ;
+    background-color: white;
+    
+}
+
+</style>
+<body>
+
+  <div class="topnav"style="border: 1px solid black;">
+    <div style="display:flex;align-items: end; justify-content:end;padding-left: 200px; padding-right: 100px;"><img src='bts.jpg'width="100"height="80"></div>
+    <a class="active" href="website_home.html">Home</a>
+    <a href="website_about.html">About</a>
+    <a href="wedding.html">Wedding</a>
+    <a href="website_services.html">What We Do</a>
+    <a href="website_contact.html">Reach Us</a>
+  </div>
+  </div>
+
+<h2 style="text-align:center">Corporate Events</h2>
+
+<div class="container">
+  <div class="mySlides">
+    <div class="numbertext">1 / 6</div>
+    <img src="award.webp" style="width:1350px;height: 550px;padding-left: 150px; background-size: cover;">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 6</div>
+    <img src="LA.jpg" style="width:1350px;height: 550px;padding-left: 150px; background-size: cover; ">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 6</div>
+    <img src="gat.jpg" style="width:1350px;height: 550px;padding-left: 150px;  background-size: cover;">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">4 / 6</div>
+    <img src="occ2.jpg" style="width:1350px;height: 550px;padding-left: 150px; background-size: cover; ">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">5 / 6</div>
+    <img src="productla.jpg" style="width:1350px;height: 550px;padding-left: 150px; background-size: cover;">
+  </div>
+    
+  <div class="mySlides">
+    <div class="numbertext">6 / 6</div>
+    <img src="inauguration.avif" style="width:1350px;height: 550px;padding-left: 150px;  background-size: cover;">
+  </div>
+    
+  <a class="prev" onclick="plusSlides(-1)">❮</a>
+  <a class="next" onclick="plusSlides(1)">❯</a>
+
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="award.webp" style="width:100%;height:150px" onclick="currentSlide(1)" alt="Award Function;">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="LA.jpg" style="width:100%;height:150px" onclick="currentSlide(2)" alt="Brand Pramotion">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gat.jpg" style="width:100%;height:150px" onclick="currentSlide(3)" alt="Get Togather">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="occ2.jpg" style="width:100%;height:150px;height:150px" onclick="currentSlide(4)" alt="jewellary Auction">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="productla.jpg" style="width:100%;height:150px" onclick="currentSlide(5)" alt="product Launching">
+    </div>    
+    <div class="column">
+      <img class="demo cursor" src="inauguration.avif" style="width:100%;height:150px" onclick="currentSlide(6)" alt="inauguration">
+    </div>
+  </div>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+</script>
+ 
+
+<footer>
+        
+  <div class="foot-panal2">
+      <ul>
+         <h2>journey EVENTS & WEDDINGS</h2>
+         <p>journey Events and Entertainments Pvt Ltd is passionate</p>
+          <p>about crafting charmingly timeless and elegant</p>
+          <p>luxurious weddings and events at stunning venues</p>
+          <p>throughout the world. As the leading wedding</p>
+          <p>designers and event organisers in Delhi and Gurgaon,</p>
+          <p> we are renowned to create authentic experiences</p>
+          <p>  worth cherishing for a lifetime.</p>
+
+      </ul>
+      <ul>
+          <h2>LINKS</h2>
+          <a href="website_home.html" style="text-decoration: none;"><h4>Home</h4></a>
+          <a href="website_about.html" style="text-decoration: none;"><h4>About Us</h4></a>
+          <a href="website_services.html" style="text-decoration: none;"><h4>What we do</h4></a>
+          <a href="wedding.html" style="text-decoration: none;"><h4>Wedding</h4></a>
+          <a href="Corporate Event.html" style="text-decoration: none;"><h4>Corporate Event</h4></a>
+          <a href="Musical_conserts.html" style="text-decoration: none;"><h4>Musical_conserts</h4></a>
+          <a href="website_contact.html" style="text-decoration: none;"><h4>Reach Uss</h4></a>
+›                 
+      </ul>
+      <ul>
+          <h2>CONTACT US</h2>
+          <p>Karad Phase3- 2 L-25/9</p>
+          <p>Krishna Palace Near by Alankar Hotel</p>
+          <p>Reload Your Balance</p>
+          <p>Email : info@journeyevents.in </p>
+      </ul>
+      <ul>
+          <h2>MAP LOCATION</h2>
+          <div class="image" style="background-size: cover;">
+          <img src="karad.png" height="200" width="200">
+      </div>
+      </ul>
+  </div>
+  <div class="foot-panal3">
+      <div class="logo"></div>
+  </div>
+  
+      <div class="copyright">
+         <h3>Copyright© journey EVENTS & ENTERTAINMENTS PVT.LTD 2018, All right reserved. | Privacy Policy</h3>
+      </div>
+  </div>
+</footer>
+ 
+</body>
+</html>

@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="veiwport" content="width=device-width,">
+<title></title>
+
+<style>
+  *{
+        margin :0;
+        padding:0;
+        box-sizing: border-box;
+      }
+  div{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-wrap: wrap;
+   
+  }
+  div img {
+     width:400px;
+     height:300px;
+     border:2px solid #ff3d0036;
+
+     box-shadow:4px 7px 7px 0px #00000042;
+     cursor:pointer;
+     margin:10px;
+     transition:400ms;
+  }
+  div img:hover {
+   
+    transform:scale(1.03);
+  }
+  .topnav {
+        overflow: hidden;
+            background-color:white;
+            display: flex;
+            align-items: end;
+            padding-right: 50px;
+            justify-content:end;
+            height: 100px;
+          }
+          
+          .topnav a {
+            float: left;
+            color: black;
+            text-align:end;
+            
+            text-decoration: none;
+            font-size: 25px;
+            padding-right: 50px;
+            display: flex;
+            align-items: end;
+            padding-bottom: 50px;
+            justify-content:end;
+            height: 100px;
+          }
+          
+          
+    .topnav a:hover {
+          background-color: rgb(255, 255, 255);
+            color: black;
+          }
+          
+    .topnav d.active {
+            background-color: white;
+            color: black;
+          }
+
+
+*{
+   box-sizing: border-box;
+}
+input[type=text],
+textarea{
+	width: 100%;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+	margin-top: 6px;
+	margin-bottom: 16px;
+	resize: vertical;
+}
+input[type=submit]{
+	background-color: #04AA6D;
+	color: white;
+	padding: 12px 20px;
+	border:none;
+	border-radius: 4px;
+	cursor: pointer;
+}
+input[type=submit]{
+	background-color: #04AA6D;
+}
+.container{
+	border-radius: 5px;
+	background-color: #f2f2f2;
+	padding: 20px;
+}
+.starlabel label:after {
+  content:" *";
+  color: red;
+}
+.symbol{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+  
+}
+footer{
+    margin-top:15px;
+   
+}
+
+.foot-panal2{
+  padding-top: 50px;
+    background-color: #d9d4d4;
+    color:white;
+    height:400px;
+    display:flex;
+    justify-content: space-evenly;
+}
+ul a{
+    display:block;
+    font-size:0.85rem;
+    margin-top:20px;
+    color:white;
+}
+/* panal3 */
+.foot-panal3{
+    background-color:#d9d4d4 ;
+    color:white;
+    border:0.5px solid white;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.logo{
+    background-image: url('icon3.avif');
+    background-size: cover;
+    height:50px;
+    width:250px;
+}
+/* panal 4 */
+
+
+.pages{
+    padding-top:25px ;
+
+}
+.copyright{
+  display:flex;
+    justify-content:center;
+    align-items: center;
+    color: gray;
+    padding-top:5px ;
+    background-color: white;
+    
+}
+
+</style>
+</head>
+<body>
+  
+
+  <div class="topnav" style="border: 1px solid black;">
+   
+    <a class="active" href="website_home.html">Home</a>
+    <a href="website_about.html">About</a>
+   
+    <a href="website_services.html">What We Do</a>
+    <a href="website_contact.html">Reach Us</a>
+  </div>
+
+  <br>
+
+ <div class="ex">
+   <div class="2" style="color: black;padding-bottom: 50px;"><h2>Rajasthani Destinastion Wedding</h2></div>
+</div>
+
+
+  <div>
+    <img src="udaypur.webp" alt=" " width="400" height="400">
+    <img src="ud2.jpeg" alt=" " width="400" height="400">
+    <img src="u3.webp" alt=" " width="400" height="400">
+    <img src="u4.jpg" alt=" " width="400" height="400">
+    <img src="ud9.webp" alt=" " width="400" height="400"> 
+    <img src="ud7.jpg" alt=" " width="400" height="400">
+
+  </div>
+  </div>
+
+        
+        <hr sytle="width:60%;">
+        <div class="container" style="background-image: url('back12.webp');background-size: cover;width: 1520px; height: 1010px;">
+          <h1 style="text-align:center">contact form</h1>
+        <p style="font-size:25px;text-align:center;line-height:30px;margin-bottom:30px;"><i>We would love to hear from you! To get started planning your event, please fill out the below form or email us at info.flygirls@gmail.com.We will get back to you within 48 hours.
+        Cheers</i></p>
+        <form action="">
+        <h2>Name</h2>
+        <label for="fname"  class="starlabel">First Name</label>
+        <input type="text"
+        id="fname" name="firstname"
+        placeholder="your name..."required>
+        <label for="lname"  class="starlabel">Last Name</label>
+        <input type="text"
+        id="lname" name="lastname"
+        placeholder="your last name..."required>
+        <h2>Partner's Name</h2>
+        <label for="fname"  class="starlabel">First Name</label>
+        <input type="text"
+        id="fname" name="firstname"
+        placeholder="your name..."required>
+        <label for="lname"  class="starlabel">Last Name</label>
+        <input type="text"
+        id="lname" name="lastname"
+        placeholder="your last name..."required>
+        <h1></h1>
+        <label for="email"  class="starlabel">Email</label>
+        <input type="text"
+        id="email" name="email"
+        placeholder="your email..."required>
+        <h1></h1>
+        <label for="phone"  class="starlabel">Phone</label>
+        <input type="numbers"
+        id="phone" name="phone"
+        placeholder="phone..."required>
+        <label for="edate"  class="starlabel">Event Date</label>
+        <input type="numbers"
+        id="edate" name="event date"
+        placeholder="event date..."required>
+        <h1></h1>
+        <label for="location"  class="starlabel">Location</label>
+        <input type="text"
+        id="location" name="location"
+        placeholder="location..."required>
+        <h1></h1>
+        <label for="oweb"  class="starlabel">How did you find our website?</label>
+        <input type="text"
+        id="oweb" name="how did you find our website"
+        placeholder="how did you find our website?"required>
+        <h1></h1>
+        <label for="interested"  class="starlabel">Interested in</label>
+        <input type="text"
+        id="interested" name="interested in"
+        placeholder="Interested in..."required>
+        <h1></h1>
+        <label for="help"  class="starlabel">How can we help?</label>
+        <input type="text"
+        id="help" name="how can we help"
+        placeholder="how can we help?"required>
+        <h1></h1>
+        <label for="submit"></label>
+        <input type="submit"
+        id="submit" name="submit"
+        placeholder="submit">
+        </div>
+        
+        
+          <footer>
+        
+          <div class="foot-panal2">
+              <ul>
+                 <h2>journey EVENTS & WEDDINGS</h2>
+                 <p>journey Events and Entertainments Pvt Ltd is passionate</p>
+                  <p>about crafting charmingly timeless and elegant</p>
+                  <p>luxurious weddings and events at stunning venues</p>
+                  <p>throughout the world. As the leading wedding</p>
+                  <p>designers and event organisers in Delhi and Gurgaon,</p>
+                  <p> we are renowned to create authentic experiences</p>
+                  <p>  worth cherishing for a lifetime.</p>
+        
+              </ul>
+              <ul>
+                  <h2>LINKS</h2>
+                  <a href="website_home.html" style="text-decoration: none;"><h4>Home</h4></a>
+                  <a href="website_about.html" style="text-decoration: none;"><h4>About Us</h4></a>
+                  <a href="website_services.html" style="text-decoration: none;"><h4>What we do</h4></a>
+                  <a href="wedding.html" style="text-decoration: none;"><h4>Wedding</h4></a>
+                  <a href="Corporate Event.html" style="text-decoration: none;"><h4>Corporate Event</h4></a>
+                  <a href="Musical_conserts.html" style="text-decoration: none;"><h4>Musical_conserts</h4></a>
+                  <a href="website_contact.html" style="text-decoration: none;"><h4>Reach Uss</h4></a>
+        ›                 
+              </ul>
+              <ul>
+                  <h2>CONTACT US</h2>
+                  <p>Karad Phase3- 2 L-25/9</p>
+                  <p>Krishna Palace Near by Alankar Hotel</p>
+                  <p>Reload Your Balance</p>
+                  <p>Email : info@journeyevents.in </p>
+              </ul>
+              <ul>
+                  <h2>MAP LOCATION</h2>
+                  <div class="image" style="background-size: cover;">
+                  <img src="karad.png" height="200" width="200">
+              </div>
+              </ul>
+          </div>
+          <div class="foot-panal3">
+              <div class="logo"></div>
+          </div>
+          
+              <div class="copyright">
+                 <h3>Copyright© journey EVENTS & ENTERTAINMENTS PVT.LTD 2018, All right reserved. | Privacy Policy</h3>
+              </div>
+          </div>
+        </footer>
+         
+        
+       
+      
+        
+</body>
+
+</html>
+

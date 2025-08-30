@@ -1,0 +1,57 @@
+body{
+    text-align: center;
+    
+    background: linear-gradient(
+        rgba(0, 0, 0, 2.0),
+        rgba(0, 0, 0, 2.0)
+      ), url("img4.jpg");
+    
+    /* margin-top: 150px;
+    margin-left: 400px; */
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    position: absolute;
+    margin-top: 150px;
+    margin-left: 500px;
+    height: 350px;
+    width:350px;
+    border:2px solid black;
+    border-radius: 3%;
+
+}
+
+.button{
+
+    color: rgb(70, 8, 202);
+    display:flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+        font-size: 50%;
+    
+}
+
+/* .forgot_passward{
+    margin-top: 30px;
+} */
+    
+
+
+ /* #container{
+    text-align: center;
+    height:350px;
+    width:300px;
+    display:list-item;
+    flex-direction: column;
+    border:2px solid black;
+    margin-left: 20px;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 20px;
+   color:blue;
+  
+   
+    
+
+}  */
